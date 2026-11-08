@@ -1,0 +1,45 @@
+Turret : "{18343824C9D533CA}Prefabs/Vehicles/Wheeled/M998/VehParts/M1025_gun_mount_M2HB.et" {
+ ID "51ACD0965653D003"
+ components {
+  SCR_UniversalInventoryStorageComponent "{54C8A16E6F5ADEDE}" {
+   MultiSlots {
+    MultiSlotConfiguration "{5A60CECAB6BEB310}" {
+     SlotTemplate InventoryStorageSlot M2ammunition {
+      Prefab "{DAF49C450F524B9C}Prefabs/Weapons/Magazines/Magazine_Mk19/LAT_Box_40x53_Mk19_48rnd_HEDP.et"
+     }
+     NumSlots 4
+    }
+   }
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   WeaponTemplate "{A39757524B0370DB}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/Mk19/LAT_Mammoth_Mk19_Pintle.et"
+  }
+  ActionsManagerComponent "{51ACD09C7181BA0B}" {
+   additionalActions {
+    SCR_ResupplyTurretBeltSupportStationAction "{6ACAB6D97D2F788C}" {
+     ParentContextList {
+      "door_r02" "door_l02" "gunner"
+     }
+     UIInfo SCR_ActionUIInfo "{6ACADF9D7C29C706}" {
+      Name "#AR-SupportStation_Resupply_Vehicle_Weapon_ActionName"
+      m_sIconName "rearm"
+     }
+     ActionTitle "Resupply 40mm"
+     "Sort Priority" 20
+     Duration -1
+     CanAggregate 1
+     PerformPerFrame 1
+     m_fLoopActionHoldDuration 0.1
+     m_bLowerWeaponOnUse 1
+     m_sSoundProject "{310B4870AE881477}Sounds/Weapons/HeavyWeapons/M242/Weapons_HeavyWeapons_M242_Handling.acp"
+     m_sSoundEventName "SOUND_RELOAD"
+     m_ResupplyData SCR_ResupplyItemSupportStationData "{6ACA950B2A3202C7}" {
+      m_sItemPrefab "{DAF49C450F524B9C}Prefabs/Weapons/Magazines/Magazine_Mk19/LAT_Box_40x53_Mk19_48rnd_HEDP.et"
+     }
+     m_iWeaponSlotID 0
+     m_iAddBulletsAmount 12
+    }
+   }
+  }
+ }
+}

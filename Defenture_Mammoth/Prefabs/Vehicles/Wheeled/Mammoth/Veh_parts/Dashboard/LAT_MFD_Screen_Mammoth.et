@@ -1,0 +1,43 @@
+GenericEntity : "{FFC6704C65DB8601}Prefabs/Vehicles/Core/MFD/LAT_MFD_Screen_Base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Object "{9C942D7FC57C11F0}Assets/Vehicles/Wheeled/Mammoth/Veh_parts/Dashboard/Mammoth_Dash.xob"
+   Materials {
+    MaterialAssignClass "{5BC4441020D7C1A6}" {
+     SourceMaterial "RenderTarget"
+     AssignedMaterial "{315EB52009645D8E}Assets/Vehicles/Core/CameraFeed/Data/LAT_CameraFeed_Glass.emat"
+    }
+   }
+  }
+  ActionsManagerComponent "{354FEFA5F10BAF37}" {
+   ActionContexts {
+    UserActionContext "{B54B3BAA2F29C840}" {
+     Position PointInfo "{F6156A8ED5106008}" {
+      Offset 0 0 -0.02
+     }
+     Radius 0.3
+     Omnidirectional 1
+    }
+   }
+   additionalActions {
+    LAT_MFDUseDisplayAction "{0B91EBDAF15942E1}" {
+     ParentContextList {
+      "mfd_driver" "mfd"
+     }
+    }
+   }
+  }
+  LAT_VehicleMFDComponent "{25A7373BA8C6A193}" {
+   m_vGlassCentre 0 0 0
+   m_vGlassRight 1 0 0
+   m_vGlassUp 0 0.978 0.209
+   m_vGlassNormal 0 0.209 -0.978
+   m_fGlassWidthM 0.294
+   m_fGlassHeightM 0.0805
+   m_sTitle "MAMMOTH"
+   m_sUnitTag "K TRP"
+   m_fSpeedMaxKmh 160
+  }
+ }
+}

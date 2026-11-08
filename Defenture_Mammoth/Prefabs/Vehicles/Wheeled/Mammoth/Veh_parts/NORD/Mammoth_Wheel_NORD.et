@@ -1,0 +1,13 @@
+GenericEntity : "{6EAB919A79E6446D}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/Mammoth_Wheel.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{93ABF671DA337A50}" {
+     SourceMaterial "Body_Camo"
+     AssignedMaterial "{79B481CF48FCE654}Assets/Vehicles/Wheeled/Mammoth/Materials/NORD/Body_Camo_NORD.emat"
+    }
+   }
+  }
+ }
+}

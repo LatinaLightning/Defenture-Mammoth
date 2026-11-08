@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4D570C49294923C8}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/Lights/VehPart_Light_Mammoth_Turn_R.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Cull none
+ BCRMap "{9EFEE8AD18AF0F92}Assets/Vehicles/Wheeled/Mammoth/Data/Textures/Mammoth_Body_BCR.edds"
+ NMOMap "{4016B11C113AEBEE}Assets/Vehicles/Wheeled/Mammoth/Data/Textures/Mammoth_Body_NMO.edds"
+}

@@ -1,0 +1,76 @@
+MetaFileClass {
+ Name "{9498C2861C5B3E51}Assets/Vehicles/Wheeled/Mammoth/Veh_parts/Mammoth_Wheel.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{1B808E9E5D66476E}" {
+     SourceMaterial "Body_Tire_Rubber"
+     AssignedMaterial "{A0E1D489BB98AD09}Assets/Vehicles/Wheeled/Mammoth/Materials/Body_Tire_Rubber.emat"
+    }
+    MaterialAssignClass "{6670A0188BED92BF}" {
+     SourceMaterial "Body_Camo"
+     AssignedMaterial "{F7F70B10137F4139}Assets/Vehicles/Wheeled/Mammoth/Materials/Body_Camo.emat"
+    }
+    MaterialAssignClass "{40C764655D144AB8}" {
+     SourceMaterial "Body_Steel"
+     AssignedMaterial "{F816184138DE3FCB}Assets/Vehicles/Wheeled/Mammoth/Materials/Body_Steel.emat"
+    }
+   }
+   MeshParams {
+    MeshParam Mammoth_Wheel {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_MT_Wheel {
+     LayerPreset "MineTriggerComplex"
+     SurfaceProperties {
+      "{FF2E0B286EC56463}Common/Materials/Game/RubberTire/rubber_tire_8mm_min.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_VC_Wheel {
+     LayerPreset "VehicleComplex"
+     SurfaceProperties {
+      "{FF2E0B286EC56463}Common/Materials/Game/RubberTire/rubber_tire_8mm_min.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UTM_FG_Wheel {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{FF2E0B286EC56463}Common/Materials/Game/RubberTire/rubber_tire_8mm_min.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6C55A6F67FC1B8E6}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "5.1.2"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{53638C04B23944D8}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{D95AE26D0F0401E3}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{C2C8B90B2C55C7DA}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{A9CA1A19FE2CCB0C}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6D2F4AF8DCFA18D7}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

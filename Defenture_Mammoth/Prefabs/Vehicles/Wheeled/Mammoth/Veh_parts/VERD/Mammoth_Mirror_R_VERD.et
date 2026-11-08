@@ -1,0 +1,13 @@
+GenericEntity : "{E9282E84FFAD9375}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/Mammoth_Mirror_R.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{83A2D9AADDD00995}" {
+     SourceMaterial "Body_Camo"
+     AssignedMaterial "{6D57CF60737407FD}Assets/Vehicles/Wheeled/Mammoth/Materials/VERD/Body_Camo_VERD.emat"
+    }
+   }
+  }
+ }
+}

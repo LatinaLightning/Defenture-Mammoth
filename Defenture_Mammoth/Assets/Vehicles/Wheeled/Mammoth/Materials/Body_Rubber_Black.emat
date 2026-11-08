@@ -1,0 +1,12 @@
+MatPBRMulti {
+ GlobalNMOMap "{4016B11C113AEBEE}Assets/Vehicles/Wheeled/Mammoth/Data/Textures/Mammoth_Body_NMO.edds"
+ Color_1 0.07 0.07 0.07 1
+ BCR_1 "{B141E00CC94C086A}Assets/_SharedData/Rubber/ST_Rubber_Aged01_1m_BCR.edds"
+ NMO_1 "{89995B9E103B5AF4}Assets/_SharedData/Rubber/ST_Rubber_Aged01_1m_NMO.edds"
+ UVTransform_1 MatUVTransform "{772C39A5A6168323}" {
+  TilingU 22
+  TilingV 11
+ }
+ DetNormal_1 1
+ Metalness_1 0
+}

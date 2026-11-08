@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{3285922108251997}Assets/Vehicles/Wheeled/Mammoth/Materials/SKALD/Ring_Camo_SKALD.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

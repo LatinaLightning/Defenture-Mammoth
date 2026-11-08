@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{454ACF5A8B09C360}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/VERD/Mammoth_Mirror_R_VERD.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

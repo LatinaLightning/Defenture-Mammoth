@@ -1,0 +1,45 @@
+Vehicle : "{BD4CA568833CE038}Prefabs/Vehicles/Wheeled/Mammoth/Mammoth_Mk19.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{35B76184A642D9AD}" {
+     SourceMaterial "Body_Camo"
+     AssignedMaterial "{276F51EA4E1FED82}Assets/Vehicles/Wheeled/Mammoth/Materials/ARCTIC/Body_Camo_ARCTIC.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{97294BD051DE4E2F}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/ARCTIC/Mammoth_Wheel_ARCTIC.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{97294BD051DE4E2F}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/ARCTIC/Mammoth_Wheel_ARCTIC.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{97294BD051DE4E2F}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/ARCTIC/Mammoth_Wheel_ARCTIC.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{97294BD051DE4E2F}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/ARCTIC/Mammoth_Wheel_ARCTIC.et"
+    }
+    RegisteringComponentSlotInfo Mirror_L {
+     Prefab "{21E598B99EBD259D}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/ARCTIC/Mammoth_Mirror_L_ARCTIC.et"
+    }
+    RegisteringComponentSlotInfo Mirror_R {
+     Prefab "{D39647B5CF585A32}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/ARCTIC/Mammoth_Mirror_R_ARCTIC.et"
+    }
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{0B6FF98A9C8054FC}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/ARCTIC/Mammoth_gun_mount_Mk19_ARCTIC.et"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "Defenture Mammoth Mk19"
+    Description "ARCTIC Pattern"
+    m_Image "{F2B7A1AA252CD603}UI/Textures/EditorPreviews/Vehicles/Wheeled/Mammoth/Mammoth_ARCTIC.edds"
+   }
+  }
+ }
+}

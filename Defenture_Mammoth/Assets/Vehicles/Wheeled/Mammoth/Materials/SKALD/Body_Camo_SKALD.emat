@@ -1,0 +1,13 @@
+MatPBRMulti {
+ Cull none
+ GlobalNMOMap "{4016B11C113AEBEE}Assets/Vehicles/Wheeled/Mammoth/Data/Textures/Mammoth_Body_NMO.edds"
+ Color_1 1 1 1 1
+ BCR_1 "{5E069EEACD358C35}Assets/Materials/snow_cam.edds"
+ NMO_1 "{839CBC1678749998}Assets/_SharedData/Metal/ST_MetalPaint_Coated_1m_NMO.edds"
+ UVTransform_1 MatUVTransform "{CFF51FFE46906F41}" {
+  TilingU 7.261
+  TilingV 3.630
+ }
+ Roughness_1 1.36
+ Metalness_1 0
+}

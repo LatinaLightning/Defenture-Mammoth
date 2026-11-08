@@ -1,0 +1,14 @@
+Turret : "{4C6DB905473ACB1B}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/LCAM_VERD/Mammoth_gun_mount_LCAM_VERD.et" {
+ ID "51ACD0965653D003"
+ components {
+  SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
+   CompartmentSlots {
+    TurretCompartmentSlot TurretCompartment {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{59C895971731BBD2}" {
+      m_sDefaultOccupantPrefab "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
+     }
+    }
+   }
+  }
+ }
+}

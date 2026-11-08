@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4241C647AB5EB846}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/VERD/Mammoth_gun_mount_Mk19_VERD.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

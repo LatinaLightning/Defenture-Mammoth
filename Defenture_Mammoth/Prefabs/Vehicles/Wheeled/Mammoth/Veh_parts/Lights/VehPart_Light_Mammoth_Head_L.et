@@ -1,0 +1,25 @@
+GameEntity : "{A50B7F75B249F351}Prefabs/Vehicles/Core/Lights/VehicleEmissiveSurface_Base.et" {
+ ID "54DEF484EE00449D"
+ components {
+  ActionsManagerComponent "{607AF25B1E930E81}" {
+   ActionContexts {
+    UserActionContext "{607AF25B752D8670}" {
+     Position PointInfo "{607AF25B752D867A}" {
+      PivotID ""
+     }
+     Radius 0.14
+     Omnidirectional 1
+    }
+   }
+  }
+  MeshObject "{54DEF48745980A1F}" {
+   Materials {
+    MaterialAssignClass "{BE939616D39B9DB1}" {
+     SourceMaterial "Light_Glass"
+     AssignedMaterial "{00BEEAF872926B63}Assets/Vehicles/Wheeled/ACV/Veh_parts/Lights/Data/ACV_Light_White.emat"
+    }
+   }
+   Object "{5EEA8EBE821C0112}Assets/Vehicles/Wheeled/Mammoth/Veh_parts/Lights/Mammoth_Light_Head_L.xob"
+  }
+ }
+}

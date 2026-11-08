@@ -1,0 +1,203 @@
+MetaFileClass {
+ Name "{8FB8CC5135050D53}Assets/Vehicles/Wheeled/Mammoth/Mammoth_Chassis.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSkinning 1
+   MaterialAssigns {
+    MaterialAssignClass "{F08DCAED8747CE17}" {
+     SourceMaterial "Body_Camo"
+     AssignedMaterial "{F7F70B10137F4139}Assets/Vehicles/Wheeled/Mammoth/Materials/Body_Camo.emat"
+    }
+    MaterialAssignClass "{4E4B132DAF621AA4}" {
+     SourceMaterial "Body_Metal_Black"
+     AssignedMaterial "{37D6585E40E02E70}Assets/Vehicles/Wheeled/Mammoth/Materials/Body_Metal_Black.emat"
+    }
+    MaterialAssignClass "{4B3D6C09497D31F7}" {
+     SourceMaterial "Body_Rubber_Black"
+     AssignedMaterial "{ECE6D40363FDC36E}Assets/Vehicles/Wheeled/Mammoth/Materials/Body_Rubber_Black.emat"
+    }
+    MaterialAssignClass "{6497D27807F9EA38}" {
+     SourceMaterial "Body_Steel"
+     AssignedMaterial "{F816184138DE3FCB}Assets/Vehicles/Wheeled/Mammoth/Materials/Body_Steel.emat"
+    }
+    MaterialAssignClass "{F2D6349C781B844A}" {
+     SourceMaterial "Body_Tire_Rubber"
+     AssignedMaterial "{A0E1D489BB98AD09}Assets/Vehicles/Wheeled/Mammoth/Materials/Body_Tire_Rubber.emat"
+    }
+    MaterialAssignClass "{BDCF5ABF2A58E7DF}" {
+     SourceMaterial "Int_Plastic_Black"
+     AssignedMaterial "{D35B55B9351B895F}Assets/Vehicles/Wheeled/Mammoth/Materials/Int_Plastic_Black.emat"
+    }
+    MaterialAssignClass "{7B37800E87D44475}" {
+     SourceMaterial "Int_Fabric"
+     AssignedMaterial "{BE10C3713EEE2158}Assets/Vehicles/Wheeled/Mammoth/Materials/Int_Fabric.emat"
+    }
+    MaterialAssignClass "{E0BD19C1AC88BEC8}" {
+     SourceMaterial "Body_Glass"
+     AssignedMaterial "{730D536933CA821A}Assets/Vehicles/Wheeled/Mammoth/Materials/Body_Glass.emat"
+    }
+   }
+   MeshParams {
+    MeshParam Hull {
+    }
+    MeshParam Steering_Wheel {
+    }
+   }
+   GeometryParams {
+    GeometryParam UTM_VFV_Hull {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{B29A18AE4BC1E4EF}Common/Materials/Game/Armor/LAT/Generic/LAT_Generic_HHS_6mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UTM_VFV_StorageRack_T_F {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{B29A18AE4BC1E4EF}Common/Materials/Game/Armor/LAT/Generic/LAT_Generic_HHS_6mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UTM_VFV_StorageRack_T_B {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{B29A18AE4BC1E4EF}Common/Materials/Game/Armor/LAT/Generic/LAT_Generic_HHS_6mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_VC_Hood {
+     LayerPreset "Vehicle"
+     SurfaceProperties {
+      "{D3A4A761377F28DE}Common/Materials/Game/VehicleParts/vehicle_body.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_VC_Grille {
+     LayerPreset "Vehicle"
+     SurfaceProperties {
+      "{D3A4A761377F28DE}Common/Materials/Game/VehicleParts/vehicle_body.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_VC_Body {
+     LayerPreset "Vehicle"
+     SurfaceProperties {
+      "{D3A4A761377F28DE}Common/Materials/Game/VehicleParts/vehicle_body.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_VC_Rear {
+     LayerPreset "Vehicle"
+     SurfaceProperties {
+      "{D3A4A761377F28DE}Common/Materials/Game/VehicleParts/vehicle_body.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_FG_Engine {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{0B9EB7B9C8DCC6A5}Common/Materials/Game/VehicleParts/engine.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_FG_Gearbox {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{0B9EB7B9C8DCC6A5}Common/Materials/Game/VehicleParts/engine.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_FG_Fueltank_01 {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{0B9EB7B9C8DCC6A5}Common/Materials/Game/VehicleParts/engine.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_FG_Battery_01 {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{0B9EB7B9C8DCC6A5}Common/Materials/Game/VehicleParts/engine.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_FG_Battery_02 {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{0B9EB7B9C8DCC6A5}Common/Materials/Game/VehicleParts/engine.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_FG_Driveshaft_01 {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{0B9EB7B9C8DCC6A5}Common/Materials/Game/VehicleParts/engine.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_FG_Driveshaft_02 {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{0B9EB7B9C8DCC6A5}Common/Materials/Game/VehicleParts/engine.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_FG_Differential_01 {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{0B9EB7B9C8DCC6A5}Common/Materials/Game/VehicleParts/engine.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_FG_Differential_02 {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{0B9EB7B9C8DCC6A5}Common/Materials/Game/VehicleParts/engine.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{301192C65904D1F1}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "5.1.2"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{A1791D76FBADD53E}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{4BE741C07AD4F81F}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{84542D6D2F0CE119}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{374F7BCB95214F49}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{CA551730785D7DCE}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

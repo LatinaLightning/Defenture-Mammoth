@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1DF0FDE145BC4D41}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/NORD/Mammoth_gun_mount_Mk19_NORD.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

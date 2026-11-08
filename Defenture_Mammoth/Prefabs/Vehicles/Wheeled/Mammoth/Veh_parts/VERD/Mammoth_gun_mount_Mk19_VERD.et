@@ -1,0 +1,17 @@
+Turret : "{C451DCF7EA23C543}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/Mk19/Mammoth_gun_mount_Mk19.et" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Materials {
+    MaterialAssignClass "{20BD9F9CDFE2647E}" {
+     SourceMaterial "Base"
+     AssignedMaterial "{3D851E5497F0603B}Assets/Vehicles/Wheeled/Mammoth/Materials/VERD/Ring_Camo_VERD.emat"
+    }
+    MaterialAssignClass "{465634E768479E2D}" {
+     SourceMaterial "HMMWV_Body_Roof_Int_38AD25796F1BEB94"
+     AssignedMaterial "{5FB980AF5C87684F}Assets/Vehicles/Wheeled/Mammoth/Materials/VERD/Ring_Camo_VERD_Int.emat"
+    }
+   }
+  }
+ }
+}

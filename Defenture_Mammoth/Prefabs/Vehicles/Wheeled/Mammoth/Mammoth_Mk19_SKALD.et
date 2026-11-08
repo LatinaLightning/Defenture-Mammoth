@@ -1,0 +1,45 @@
+Vehicle : "{BD4CA568833CE038}Prefabs/Vehicles/Wheeled/Mammoth/Mammoth_Mk19.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{E85416F6FAFF9E77}" {
+     SourceMaterial "Body_Camo"
+     AssignedMaterial "{6277F676013073D3}Assets/Vehicles/Wheeled/Mammoth/Materials/SKALD/Body_Camo_SKALD.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{1DE1C876E6B120CC}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/SKALD/Mammoth_Wheel_SKALD.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{1DE1C876E6B120CC}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/SKALD/Mammoth_Wheel_SKALD.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{1DE1C876E6B120CC}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/SKALD/Mammoth_Wheel_SKALD.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{1DE1C876E6B120CC}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/SKALD/Mammoth_Wheel_SKALD.et"
+    }
+    RegisteringComponentSlotInfo Mirror_L {
+     Prefab "{121AA924313B753B}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/SKALD/Mammoth_Mirror_L_SKALD.et"
+    }
+    RegisteringComponentSlotInfo Mirror_R {
+     Prefab "{8D13155DEE1E7566}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/SKALD/Mammoth_Mirror_R_SKALD.et"
+    }
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{5E6CEFC3C9940E2B}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/SKALD/Mammoth_gun_mount_Mk19_SKALD.et"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "Defenture Mammoth Mk19"
+    Description "SKALD Pattern"
+    m_Image "{6DDDD48544663C86}UI/Textures/EditorPreviews/Vehicles/Wheeled/Mammoth/Mammoth_SKALD.edds"
+   }
+  }
+ }
+}

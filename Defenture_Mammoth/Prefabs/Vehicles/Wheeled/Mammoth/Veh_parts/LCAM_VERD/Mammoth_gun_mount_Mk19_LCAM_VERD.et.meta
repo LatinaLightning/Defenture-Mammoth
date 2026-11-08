@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0B88BA604099F93B}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/LCAM_VERD/Mammoth_gun_mount_Mk19_LCAM_VERD.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

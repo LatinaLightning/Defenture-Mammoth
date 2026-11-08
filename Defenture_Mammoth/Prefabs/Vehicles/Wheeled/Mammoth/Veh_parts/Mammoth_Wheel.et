@@ -1,0 +1,29 @@
+GenericEntity : "{8DB4EEC64B2C8A08}Prefabs/Vehicles/Core/VehicleWheel_base.et" {
+ ID "4B42E71698F5739C"
+ components {
+  ActionsManagerComponent "{5E1CA64E3C981BB5}" {
+   ActionContexts {
+    UserActionContext "{5E1CA64E315DF059}" {
+     Position PointInfo "{5E1CA64E4AA94362}" {
+      Offset -0.3 0 0
+     }
+     Radius 0.55
+     Omnidirectional 1
+    }
+   }
+  }
+  MeshObject "{4B42E716914465B9}" {
+   Object "{9498C2861C5B3E51}Assets/Vehicles/Wheeled/Mammoth/Veh_parts/Mammoth_Wheel.xob"
+  }
+  SCR_DamageManagerComponent "{3EBB276D48AFFF41}" {
+   "Additional hit zones" {
+    SCR_WheelHitZone Wheel : "{47C1960CC52E85C0}Prefabs/Vehicles/Core/Configs/HitZones/Wheel_Offroad.conf" {
+     HZDefault 1
+     m_pDestructionHandler SCR_DestructionBaseHandler "{EDE5A86043E5A95A}" {
+      m_bAllowHideWreck 0
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,32 @@
+GenericEntity : "{A507D9AE39652BD6}Prefabs/Vehicles/Core/Vehicle_Part_Base.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Object "{3E3709BA5A7F9CDF}Assets/Vehicles/Wheeled/Mammoth/Veh_parts/Mammoth_Mirror_R.xob"
+  }
+  SCR_DamageManagerComponent "{3EBB276D48AFFF41}" {
+   "Additional hit zones" {
+    SCR_VehicleHitZone Mirror {
+     HZDefault 1
+     ColliderNames {
+      "UBX_VFV_Mirror_R"
+     }
+     MaxHealth 25
+     "Melee multiplier" 1
+     "Kinetic multiplier" 1
+     "Fragmentation multiplier" 1
+     "Explosive multiplier" 1
+     "Incendiary multiplier" 0
+     "Fire multiplier" 0
+     "Collision multiplier" 0.2
+     m_pDestructionHandler SCR_DestructionBaseHandler "{40EEEE5214734088}" {
+      m_bAllowHideWreck 1
+      m_bDisablePhysicsAfterDestroyed 1
+     }
+     m_sDestructionSoundEvent "SOUND_VEHICLE_LIGHT_DESTRUCTION"
+     m_eHitZoneGroup CARGO
+    }
+   }
+  }
+ }
+}

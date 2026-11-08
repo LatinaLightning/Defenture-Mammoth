@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{276F51EA4E1FED82}Assets/Vehicles/Wheeled/Mammoth/Materials/ARCTIC/Body_Camo_ARCTIC.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

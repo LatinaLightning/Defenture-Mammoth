@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{ACA5EEB9E346621C}Assets/Vehicles/Wheeled/Mammoth/Veh_parts/Dashboard/Data/RenderTarget.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

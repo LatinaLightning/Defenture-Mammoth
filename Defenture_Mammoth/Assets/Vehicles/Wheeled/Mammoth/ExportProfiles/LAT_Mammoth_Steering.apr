@@ -1,0 +1,9 @@
+$animExportProfile {
+ #trackCount 152
+ #defaultFn ""
+ $tracks {
+  "v_root"  ""  ""
+  "v_body"  "v_root"  ""
+  "v_steering_wheel"  "v_body"  "RA"
+ }
+}

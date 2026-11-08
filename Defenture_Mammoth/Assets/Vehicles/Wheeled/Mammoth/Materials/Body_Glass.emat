@@ -1,0 +1,16 @@
+MatPBRBasicGlass {
+ Color 0.402 0.402 0.402 1
+ ZWrite 0
+ ZBias 2
+ Sort translucent
+ CastShadow 0
+ OccludeRain 0
+ OccludeWetness 0
+ DisablePriorityProbes 1
+ SurfaceProperties "{3DC7C8A918E3F4A5}Common/Materials/Game/glass.gamemat"
+ AlphaMul 0.16
+ BlendMode AlphaBlend
+ RoughnessScale 0.2
+ MetalnessScale 0.8
+ DielectricReflectance 0.05
+}

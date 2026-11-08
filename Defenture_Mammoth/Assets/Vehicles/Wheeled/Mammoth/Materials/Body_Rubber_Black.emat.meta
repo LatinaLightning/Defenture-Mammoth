@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{ECE6D40363FDC36E}Assets/Vehicles/Wheeled/Mammoth/Materials/Body_Rubber_Black.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

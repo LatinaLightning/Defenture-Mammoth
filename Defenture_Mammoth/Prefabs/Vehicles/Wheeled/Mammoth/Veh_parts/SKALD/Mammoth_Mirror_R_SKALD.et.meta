@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{8D13155DEE1E7566}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/SKALD/Mammoth_Mirror_R_SKALD.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

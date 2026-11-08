@@ -1,0 +1,62 @@
+GenericEntity : "{E517E6CCC1DF5737}Prefabs/Weapons/HeavyWeapons/HMG_M2HB_pintle_M1025.et" {
+ ID "476AE74DE20E1061"
+ components {
+  WeaponSoundComponent "{5A8685198A9AEEDD}" {
+   Filenames {
+    "{1A619AD876DD71BE}Sounds/Weapons/Attachments/Underbarrel/M203/Weapons_Attch_Underbarrel_M203_Shot.acp" "{4928189A8BCB7932}Sounds/Vehicles/Wheeled/M998/Vehicles_M998_Turret.acp" "{310B4870AE881477}Sounds/Weapons/HeavyWeapons/M242/Weapons_HeavyWeapons_M242_Handling.acp"
+   }
+  }
+  MeshObject "{CFBAA4B701F95D69}" {
+   Object "{52B072EE49B55FE5}Assets/Vehicles/Wheeled/Mammoth/Veh_parts/Mk19/LAT_Mk19_Pintle.xob"
+  }
+  RigidBody "{506CDB90557DDA8B}" {
+   Mass 35
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    ItemDisplayName WeaponUIInfo "{5222CB07E1D123E9}" {
+     Name "Mk19 40mm"
+     Description "Mk19 Mod 3 40x53mm belt-fed automatic grenade launcher."
+    }
+   }
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    SightsComponent "{BB23A637957CFFF8}" {
+     SightsPosition PointInfo "{BB23A63796688E69}" {
+      PivotID "w_sight"
+      Offset 0 0 -0.25
+      Angles 0 0 0
+     }
+    }
+    MuzzleComponent "{50F64C4591CD7AA6}" {
+     components {
+      CaseEjectingEffectComponent "{5122AAD190FCA21D}" {
+       ParticleEffect "{7468FEC574DB94ED}Particles/Weapon/M230LF/LAT_Casing_30x113.ptc"
+      }
+     }
+     FireModes {
+      BaseFireMode "{B80A64F4A8EF8333}" : "{A512F292D96BCB9F}Prefabs/Weapons/Core/Configs/FireModes/FireMode_Auto.conf" {
+       RoundsPerMinute 375
+       UIName "375RPM"
+      }
+     }
+     ChamberedAmmo 0
+     MagazineWell LAT_MagazineWellMk19 "{476AE746AB0E8948}" {
+     }
+     UIInfo MuzzleUIInfo "{2FBBA72C906C627E}" {
+      m_bShowCaliber 1
+      m_sCaliber "40x53mm"
+     }
+     ReloadDuration 11
+     MagazineTemplate "{DAF49C450F524B9C}Prefabs/Weapons/Magazines/Magazine_Mk19/LAT_Box_40x53_Mk19_48rnd_HEDP.et"
+    }
+   }
+   UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
+    Name "Mk19 40mm"
+    Description "Mk19 Mod 3 40x53mm belt-fed automatic grenade launcher."
+    m_bShowWeaponName 1
+   }
+  }
+ }
+}

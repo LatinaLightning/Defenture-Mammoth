@@ -1,0 +1,11 @@
+MatPBRMulti : "{25972DF0C3A7330C}Assets/Vehicles/Wheeled/M998/Data/HMMWV_Body_Roof.emat" {
+ Enabled_4 0
+ Color_1 0.419 0.454 0.24 1
+ BCR_1 "{69664C7AE43E919C}Common/Textures/Camouflage/T_CamoRectangle_05_BC.edds"
+ NMO_1 "{839CBC1678749998}Assets/_SharedData/Metal/ST_MetalPaint_Coated_1m_NMO.edds"
+ UVTransform_1 MatUVTransform "{60B3674B81006249}" {
+  TilingU 0.660
+  TilingV 0.660
+ }
+ Roughness_1 1.36
+}

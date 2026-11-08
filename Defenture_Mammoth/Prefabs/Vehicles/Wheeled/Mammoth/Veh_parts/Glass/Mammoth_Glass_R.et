@@ -1,0 +1,35 @@
+GenericEntity : "{A507D9AE39652BD6}Prefabs/Vehicles/Core/Vehicle_Part_Base.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Object "{050A6631379F6CB5}Assets/Vehicles/Wheeled/Mammoth/Veh_parts/Glass/Mammoth_Glass_R.xob"
+   CastShadow 0
+   CastFarShadow 0
+  }
+  SCR_DamageManagerComponent "{3EBB276D48AFFF41}" {
+   "Additional hit zones" {
+    SCR_VehicleHitZone Windshield {
+     HZDefault 1
+     ColliderNames {
+      "UTM_FG_Glass_R"
+     }
+     MaxHealth 100
+     DamageReduction 5
+     "Melee multiplier" 1
+     "Kinetic multiplier" 4
+     "Fragmentation multiplier" 2
+     "Explosive multiplier" 2
+     "Incendiary multiplier" 0
+     "Fire multiplier" 0
+     "Collision multiplier" 1
+     m_pDestructionHandler SCR_DestructionBaseHandler "{012E19236A11DF20}" {
+      m_bAllowHideWreck 1
+      m_bDisablePhysicsAfterDestroyed 1
+     }
+     m_sDestructionSoundEvent "SOUND_VEHICLE_WINDOW_DESTRUCTION"
+     m_eHitZoneGroup CARGO
+    }
+   }
+  }
+ }
+}

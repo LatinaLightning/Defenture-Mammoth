@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B53C2D153631A72F}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/LCAM_VERD/Mammoth_Wheel_LCAM_VERD.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

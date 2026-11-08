@@ -1,0 +1,250 @@
+AnimSetInstanceSource {
+ Template "{6DE48A18B88A8CF1}Assets/Vehicles/Wheeled/M998/workspaces/M998.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.UnconsciousOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.UnconsciousOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.UnconsciousIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.Throttle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.ShiftGear" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.AccelerationSpine" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.Idle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.LightsOff" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.LightsOn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.UnconsciousOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.Brake" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.UnconsciousIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.UnconsciousIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.UnconsciousIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.UnconsciousIdle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.UnconsciousIdle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.UnconsciousIdle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.UnconsciousIdle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Idle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.Idle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.Idle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.Idle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.Idle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.AccelerationSpine" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.UnconsciousOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.UnconsciousIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.UnconsciousIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.UnconsciousOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.UnconsciousOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.UnconsciousIdle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.UnconsciousIdle" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStartIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStartLoop" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStartOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStop" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.UnconsciousDeath" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.UnconsciousDeath" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.UnconsciousDeath" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.UnconsciousDeath" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.UnconsciousDeath" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.UnconsciousDeath" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.HeadLook" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.HeadLook" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.HeadLook" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.HeadLook" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.HeadLook" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.HeadLook" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Death" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.Death" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.Death" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.Death" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.Death" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.Death" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.AccelerationSpine" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.AccelerationSpine" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.AccelerationSpine" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.AccelerationSpine" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.SteeringExtreme" {
+   Resource "{23BF3A2F2731A8C5}Assets/Vehicles/Wheeled/Mammoth/Anims/Vehicle/v_LAT_Mammoth_steering_wheel.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.SteeringMain" {
+   Resource "{23BF3A2F2731A8C5}Assets/Vehicles/Wheeled/Mammoth/Anims/Vehicle/v_LAT_Mammoth_steering_wheel.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.Clutch" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.GetOutR" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.GetOutL" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.GetOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.GetOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.GetOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.GetIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.GetInR" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.GetInL" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.GetIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.GetIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.GetIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.GetOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HornIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HornLoop" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HornOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeoff" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeOn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeIn" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeLoop" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeOut" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStartOutOff" {
+   Resource "{9C6207BA97798F1C}Assets/Vehicles/Wheeled/M998/anm/v_M998_empty.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{59EC9311F5E04B62}" {
+ }
+}

@@ -3,6 +3,6 @@ GameProject {
  GUID "6AC61CF89C7D252F"
  TITLE "Defenture Mammoth"
  Dependencies {
-  "58D0FB3206B6F859"
+  "58D0FB3206B6F859" "692829D79F7A3D48"
  }
 }

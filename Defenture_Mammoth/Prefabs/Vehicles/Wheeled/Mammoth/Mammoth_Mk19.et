@@ -1,0 +1,28 @@
+Vehicle : "{10DDDEFABD6CF36E}Prefabs/Vehicles/Wheeled/Mammoth/Mammoth_base.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SCR_UniversalInventoryStorageComponent "{5916C587FC993363}" {
+   MultiSlots {
+    MultiSlotConfiguration "{1BEB318819A32620}" {
+     SlotTemplate InventoryStorageSlot Reloads {
+      Prefab "{DAF49C450F524B9C}Prefabs/Weapons/Magazines/Magazine_Mk19/LAT_Box_40x53_Mk19_48rnd_HEDP.et"
+     }
+     NumSlots 6
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "Defenture Mammoth Mk19"
+    m_Image "{25319C8356DE6AC6}UI/Textures/EditorPreviews/Vehicles/Wheeled/Mammoth/Mammoth_Mk19.edds"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{C451DCF7EA23C543}Prefabs/Vehicles/Wheeled/Mammoth/Veh_parts/Mk19/Mammoth_gun_mount_Mk19.et"
+    }
+   }
+  }
+ }
+}

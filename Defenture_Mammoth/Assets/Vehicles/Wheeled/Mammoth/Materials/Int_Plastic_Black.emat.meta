@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{D35B55B9351B895F}Assets/Vehicles/Wheeled/Mammoth/Materials/Int_Plastic_Black.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}
