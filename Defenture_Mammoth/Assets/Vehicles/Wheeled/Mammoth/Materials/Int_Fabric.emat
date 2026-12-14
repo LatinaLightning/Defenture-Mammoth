@@ -1,4 +1,13 @@
 MatPBRBasic {
+ TIMap "{9EFEE8AD18AF0F92}Assets/Vehicles/Wheeled/Mammoth/Data/Textures/Mammoth_Body_BCR.edds"
+ TITemperature1 24
+ TITemperatureCoef1 1
+ TITemperature2 24
+ TITemperatureCoef2 1
+ TITemperature3 24
+ TITemperatureCoef3 1
+ TITemperature4 24
+ TITemperatureCoef4 1
  Cull none
  BCRMap "{9EFEE8AD18AF0F92}Assets/Vehicles/Wheeled/Mammoth/Data/Textures/Mammoth_Body_BCR.edds"
  NMOMap "{4016B11C113AEBEE}Assets/Vehicles/Wheeled/Mammoth/Data/Textures/Mammoth_Body_NMO.edds"

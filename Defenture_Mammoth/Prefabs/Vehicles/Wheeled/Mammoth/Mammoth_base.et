@@ -736,9 +736,27 @@ Vehicle : "{1F9BB80C3EC3C891}Prefabs/Vehicles/Core/Wheeled_Car_Base.et" {
     m_bRefundable 0
    }
    UseCapacityCoefficient 0
-   MaxCumulativeVolume 350000
+   MaxCumulativeVolume 375000
    MaxItemSize 50 200 50
    MultiSlots {
+    MultiSlotConfiguration "{6CA2B0D501AB3441}" {
+     SlotTemplate InventoryStorageSlot LAT_M3E1 {
+      Prefab "{00C2B80ADC975529}Prefabs/Weapons/Launchers/LAT_M3E1/LAT_M3E1_FCS.et"
+     }
+     NumSlots 1
+    }
+    MultiSlotConfiguration "{6CA2B0D502D48A44}" {
+     SlotTemplate InventoryStorageSlot LAT_84mm_HEAT551 {
+      Prefab "{562B9CE89DC45793}Prefabs/Weapons/Ammo/LAT_84mm/LAT_Ammo_84mm_HEAT551.et"
+     }
+     NumSlots 4
+    }
+    MultiSlotConfiguration "{6CA2B0D503ED679B}" {
+     SlotTemplate InventoryStorageSlot LAT_84mm_HE441D {
+      Prefab "{024F7B822FB514B1}Prefabs/Weapons/Ammo/LAT_84mm/LAT_Ammo_84mm_HE441D.et"
+     }
+     NumSlots 2
+    }
     MultiSlotConfiguration "{5A60CECB549327C1}" {
      SlotTemplate InventoryStorageSlot Bandages {
       Prefab "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et"

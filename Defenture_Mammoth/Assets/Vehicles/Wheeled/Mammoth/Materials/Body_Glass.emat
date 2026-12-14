@@ -1,4 +1,13 @@
 MatPBRBasicGlass {
+ TIMap "{DDFA1BE6FC945C12}Assets/_SharedData/Metal/ST_Metal_Stainles01_1m_BCR.edds"
+ TITemperature1 18
+ TITemperatureCoef1 1
+ TITemperature2 18
+ TITemperatureCoef2 1
+ TITemperature3 18
+ TITemperatureCoef3 1
+ TITemperature4 18
+ TITemperatureCoef4 1
  Color 0.402 0.402 0.402 1
  ZWrite 0
  ZBias 2
