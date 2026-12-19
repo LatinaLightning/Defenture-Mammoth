@@ -288,6 +288,7 @@ Vehicle : "{1F9BB80C3EC3C891}Prefabs/Vehicles/Core/Wheeled_Car_Base.et" {
    Mass 5300
    CenterOfMass 0 0.75 0.2
    LinearDamping 0.032
+   AngularDamping 0.97
    LinearSleepingThreashold 0.4
    AngularSleepingThreashold 0.5
   }
@@ -887,6 +888,8 @@ Vehicle : "{1F9BB80C3EC3C891}Prefabs/Vehicles/Core/Wheeled_Car_Base.et" {
    m_fVehicleDestroyDamage 20000
    m_fVehicleDamageSpeedThreshold 25
    m_fVehicleSpeedDestroy 160
+   m_fOccupantsDamageSpeedThreshold 50
+   m_fOccupantsSpeedDeath 160
   }
   VehicleWheeledSimulation "{731B26FCA2F19855}" {
    Simulation Wheeled "{4D8B26DEA5F25978}" {
@@ -934,11 +937,11 @@ Vehicle : "{1F9BB80C3EC3C891}Prefabs/Vehicles/Core/Wheeled_Car_Base.et" {
        "Anti slip torque" 6000
       }
       Suspension Suspension "{4D8B26DFF8859A7B}" {
-       MaxSteeringAngle 30
-       SpringRate 130
-       CompressionDamper 5600
-       RelaxationDamper 7600
-       MaxTravelUp 0.2
+       MaxSteeringAngle 28
+       SpringRate 160
+       CompressionDamper 14000
+       RelaxationDamper 15000
+       MaxTravelUp 0.22
        MaxTravelDown 0.17
       }
       Wheel Wheel "{4D8B26DFFE211745}" {
@@ -975,11 +978,11 @@ Vehicle : "{1F9BB80C3EC3C891}Prefabs/Vehicles/Core/Wheeled_Car_Base.et" {
        "Anti slip torque" 6000
       }
       Suspension Suspension "{4D8B26DF2B10AE05}" {
-       MaxSteeringAngle -9
-       SpringRate 130
-       CompressionDamper 5600
-       RelaxationDamper 7600
-       MaxTravelUp 0.2
+       MaxSteeringAngle 0
+       SpringRate 160
+       CompressionDamper 14000
+       RelaxationDamper 15000
+       MaxTravelUp 0.22
        MaxTravelDown 0.17
       }
       Wheel Wheel "{4D8B26DF30A4E4D7}" {
